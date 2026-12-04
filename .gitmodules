@@ -167,8 +167,3 @@ ignore = all
 path = Jest
 url = ssh://git@github.com/DependencyCodeEditorLand/Jest.git
 ignore = all
-
-[submodule "CLI"]
-path = CLI
-url = ssh://git@github.com/DependencyCodeEditorLand/CLI.git
-ignore = all
